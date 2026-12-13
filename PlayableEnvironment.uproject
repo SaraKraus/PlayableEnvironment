@@ -20,16 +20,10 @@
 			"Enabled": true
 		},
 		{
-			"Name": "Fab",
-			"Enabled": false
-		},
-		{
-			"Name": "FabLauncher",
-			"Enabled": false,
+			"Name": "PlayFabParty",
+			"Enabled": true,
 			"SupportedTargetPlatforms": [
-				"Win64",
-				"Mac",
-				"Linux"
+				"Win64"
 			]
 		}
 	],
